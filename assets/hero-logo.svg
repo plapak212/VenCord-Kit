@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 250" fill="none">
+  <defs>
+    <!-- Soft pastel pink outer glow/shadow under sticker -->
+    <filter id="stickerShadow" x="-12%" y="-12%" width="124%" height="130%">
+      <feDropShadow dx="0" dy="5" stdDeviation="0" flood-color="#f294b4" flood-opacity="0.95"/>
+      <feDropShadow dx="0" dy="10" stdDeviation="8" flood-color="#000000" flood-opacity="0.35"/>
+    </filter>
+    <!-- White sticker outline filter -->
+    <filter id="whiteSticker" x="-15%" y="-15%" width="130%" height="130%">
+      <feMorphology in="SourceAlpha" operator="dilate" radius="11" result="dilated"/>
+      <feFlood flood-color="#ffffff" result="white"/>
+      <feComposite in="white" in2="dilated" operator="in" result="outline"/>
+      <feMerge>
+        <feMergeNode in="outline"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <linearGradient id="pinkGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="0" y2="85">
+      <stop offset="0%" stop-color="#f59bba"/>
+      <stop offset="100%" stop-color="#e87ea3"/>
+    </linearGradient>
+    <linearGradient id="catGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f7a4c0"/>
+      <stop offset="100%" stop-color="#ec83a7"/>
+    </linearGradient>
+  </defs>
+
+  <g filter="url(#stickerShadow)">
+    <g filter="url(#whiteSticker)">
+      <!-- ========== TOP LEFT DECORATIONS: WRENCH & PACKAGE BOX ========== -->
+      <!-- Wrench & Screwdriver icon -->
+      <g transform="translate(152, 22) rotate(-8)">
+        <rect x="0" y="0" width="32" height="32" rx="7" fill="#32302f"/>
+        <!-- Screwdriver -->
+        <path d="M9 23 L22 10" stroke="#ebdbb2" stroke-width="3.2" stroke-linecap="round"/>
+        <path d="M21 7 L25 11 L22 14 L18 10 Z" fill="#f089ab"/>
+        <!-- Wrench -->
+        <path d="M10 10 L23 23" stroke="#d5c4a1" stroke-width="3.4" stroke-linecap="round"/>
+        <circle cx="9.5" cy="9.5" r="3.5" fill="#d5c4a1"/>
+        <circle cx="8.5" cy="8.5" r="1.5" fill="#32302f"/>
+      </g>
+
+      <!-- Package box icon -->
+      <g transform="translate(206, 16) rotate(8)">
+        <path d="M18 3 L33 10.5 L33 27.5 L18 35 L3 27.5 L3 10.5 Z" fill="#d79921" stroke="#2d2b2e" stroke-width="2.5" stroke-linejoin="round"/>
+        <path d="M18 3 L33 10.5 L18 18 L3 10.5 Z" fill="#fabd2f" stroke="#2d2b2e" stroke-width="2" stroke-linejoin="round"/>
+        <path d="M18 18 L18 35" stroke="#2d2b2e" stroke-width="2.2"/>
+        <path d="M10.5 6.8 L25.5 14.2" stroke="#ebdbb2" stroke-width="2.4" stroke-linecap="round"/>
+      </g>
+
+      <!-- ========== TOP RIGHT MINI PLUGIN CARD ("petpet") ========== -->
+      <g transform="translate(274, 24) rotate(4)">
+        <rect x="0" y="0" width="154" height="84" rx="14" fill="#2b292c" stroke="#1d1b1e" stroke-width="2.5"/>
+        <!-- Title "petpet" -->
+        <text x="16" y="28" font-family="Inter, 'Segoe UI', sans-serif" font-size="16" font-weight="700" fill="#f2e6d8">petpet</text>
+        <!-- Toggle Switch ON (Pink) -->
+        <rect x="106" y="13" width="34" height="19" rx="9.5" fill="#f089ab"/>
+        <circle cx="130.5" cy="22.5" r="7" fill="#ffffff"/>
+        <path d="M127.8 22.6 L129.8 24.5 L133.2 20.6" stroke="#f089ab" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+        <!-- Subtext lines -->
+        <text x="16" y="47" font-family="Inter, 'Segoe UI', sans-serif" font-size="8.6" font-weight="500" fill="#bdae93">Adds a /petpet slash command</text>
+        <text x="16" y="59" font-family="Inter, 'Segoe UI', sans-serif" font-size="8.6" font-weight="500" fill="#bdae93">to create headpat gifs from any</text>
+        <text x="16" y="71" font-family="Inter, 'Segoe UI', sans-serif" font-size="8.6" font-weight="500" fill="#bdae93">image</text>
+      </g>
+
+      <!-- ========== "Ven" DARK BOLD ROUNDED LETTERS ========== -->
+      <g transform="translate(56, 46)">
+        <!-- V -->
+        <path d="M10 10 L35 76 L60 10" stroke="#2d2b2e" stroke-width="20" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <!-- e -->
+        <path d="M84 52 L124 52 C125 32 112 22 97 22 C80 22 70 35 70 50 C70 67 82 77 100 77 C110 77 118 73 123 68" stroke="#2d2b2e" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <!-- n -->
+        <path d="M148 75 L148 28 M148 44 C153 27 166 22 178 24 C190 26 196 36 196 50 L196 75" stroke="#2d2b2e" stroke-width="17" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      </g>
+
+      <!-- ========== SLEEPING PINK CAT (BOTTOM LEFT) ========== -->
+      <g transform="translate(46, 126)">
+        <!-- Cat curled body -->
+        <path d="M18 72 C14 45 36 30 68 30 C102 30 126 45 124 72 C122 86 104 92 70 92 C36 92 20 86 18 72 Z" fill="url(#catGrad)" stroke="#d96b92" stroke-width="3"/>
+        <!-- Cat head -->
+        <ellipse cx="52" cy="50" rx="34" ry="26" fill="url(#catGrad)" stroke="#d96b92" stroke-width="3"/>
+        <!-- Left Ear -->
+        <path d="M24 36 L22 10 L44 26 Z" fill="url(#catGrad)" stroke="#d96b92" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M27 31 L26 17 L38 26 Z" fill="#ffd6e5"/>
+        <!-- Right Ear -->
+        <path d="M60 26 L80 10 L79 36 Z" fill="url(#catGrad)" stroke="#d96b92" stroke-width="3" stroke-linejoin="round"/>
+        <path d="M65 26 L76 17 L75 31 Z" fill="#ffd6e5"/>
+        <!-- Sleeping closed eyes -->
+        <path d="M32 49 Q39 56 46 49" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+        <path d="M56 49 Q63 56 70 49" stroke="#ffffff" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+        <!-- Cute nose & smile -->
+        <ellipse cx="51" cy="56" rx="3" ry="2" fill="#ffffff"/>
+        <path d="M46 60 Q51 64 56 60" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" fill="none"/>
+        <!-- Paws tucked under chin -->
+        <ellipse cx="32" cy="74" rx="14" ry="9" fill="#f7a4c0" stroke="#d96b92" stroke-width="2.8"/>
+        <ellipse cx="64" cy="78" rx="14" ry="8.5" fill="#f7a4c0" stroke="#d96b92" stroke-width="2.8"/>
+        <!-- Curled tail -->
+        <path d="M118 68 C134 68 134 86 112 88" stroke="#f59bba" stroke-width="11" stroke-linecap="round" fill="none"/>
+        <path d="M118 68 C134 68 134 86 112 88" stroke="#d96b92" stroke-width="2.5" stroke-linecap="round" fill="none"/>
+      </g>
+
+      <!-- ========== "Z z z" SLEEPING BUBBLES ========== -->
+      <g fill="#f089ab" stroke="#ffffff" stroke-width="1.2" font-family="'Fredoka', 'Nunito', Inter, sans-serif" font-weight="900">
+        <text x="166" y="154" font-size="28" transform="rotate(-12 166 154)">Z</text>
+        <text x="192" y="176" font-size="22" transform="rotate(8 192 176)">Z</text>
+        <text x="208" y="198" font-size="18" transform="rotate(-6 208 198)">z</text>
+      </g>
+
+      <!-- ========== TWO PINK HEARTS BELOW PETPET CARD ========== -->
+      <g transform="translate(278, 96)">
+        <path d="M16 28 C16 28 2 18 2 9.5 C2 4.5 6 1 10.5 1 C13.2 1 15.2 2.5 16 4.5 C16.8 2.5 18.8 1 21.5 1 C26 1 30 4.5 30 9.5 C30 18 16 28 16 28 Z" fill="#f07da3" stroke="#ffffff" stroke-width="2.5" transform="rotate(-10 16 14)"/>
+        <path d="M44 24 C44 24 32 16 32 8.8 C32 4.5 35.4 1.5 39.2 1.5 C41.5 1.5 43.3 2.8 44 4.5 C44.7 2.8 46.5 1.5 48.8 1.5 C52.6 1.5 56 4.5 56 8.8 C56 16 44 24 44 24 Z" fill="#f7a4c0" stroke="#ffffff" stroke-width="2.2" transform="rotate(10 44 12)"/>
+      </g>
+
+      <!-- ========== "cord" PASTEL PINK BOLD ROUNDED LETTERS ========== -->
+      <g transform="translate(232, 128)">
+        <!-- c -->
+        <path d="M54 32 C47 22 33 19 21 25 C8 32 5 50 13 64 C21 77 39 80 54 71" stroke="url(#pinkGrad)" stroke-width="20" stroke-linecap="round" fill="none"/>
+        <!-- o -->
+        <ellipse cx="104" cy="49" rx="26" ry="27" stroke="url(#pinkGrad)" stroke-width="19" fill="none"/>
+        <!-- r -->
+        <path d="M156 76 L156 26 M156 44 C161 28 172 22 184 24" stroke="url(#pinkGrad)" stroke-width="19" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <!-- d -->
+        <path d="M245 4 L245 76" stroke="url(#pinkGrad)" stroke-width="19" stroke-linecap="round"/>
+        <path d="M244 31 C236 21 219 20 209 29 C198 39 198 58 209 69 C219 78 236 77 244 66" stroke="url(#pinkGrad)" stroke-width="19" stroke-linecap="round" fill="none"/>
+
+        <!-- Subtle cute sakura/sparkle dots on "cord" -->
+        <circle cx="18" cy="46" r="3" fill="#ffd9e7"/>
+        <circle cx="38" cy="70" r="2.2" fill="#ffd9e7"/>
+        <circle cx="88" cy="34" r="2.8" fill="#ffd9e7"/>
+        <circle cx="118" cy="64" r="2.5" fill="#ffd9e7"/>
+        <circle cx="156" cy="48" r="2.6" fill="#ffd9e7"/>
+        <circle cx="212" cy="54" r="3" fill="#ffd9e7"/>
+        <circle cx="245" cy="22" r="2.5" fill="#ffd9e7"/>
+      </g>
+    </g>
+  </g>
+</svg>
